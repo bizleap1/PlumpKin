@@ -1,0 +1,37 @@
+/* PlumpKin Brand Design System Tokens */
+:root {
+  /* Primary Brand Colours */
+  --color-warm-pumpkin: #E87A24;
+  --color-soft-apricot: #F29F67;
+  --color-natural-green: #306D29;
+  --color-natural-green-dark: #25561F;
+  --color-warm-cream: #FAF5EE;
+  --color-warm-cocoa: #4A3222;
+  --color-warm-cocoa-deep: #382519;
+
+  /* Supporting Colours */
+  --color-muted-sage: #8FA382;
+  --color-oat-foam: #F2E6D5;
+  --color-sky-blue: #60C1E5;
+
+  /* Soft Background Colours */
+  --color-sky-mist: #EBF5F7;
+  --color-peach-tint: #FDECE0;
+  --color-oat-tint: #F6EFE4;
+  --color-sage-mist: #EBF1E8;
+
+  /* Functional Neutrals */
+  --color-surface-white: #FFFFFF;
+  --color-border-subtle: rgba(74, 50, 34, 0.14);
+  --color-text-muted: rgba(74, 50, 34, 0.78);
+
+  /* Typography */
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Layout & Spacing */
+  --max-content-width: 1440px;
+  --radius-btn: 8px;
+  --radius-card: 12px;
+  --transition-base: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
